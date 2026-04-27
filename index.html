@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Connect 4</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <h1>Connect 4</h1>
+
+    <div class="top-bar">
+      <button id="twoPlayerBtn">2 Players</button>
+
+      <select id="aiLevel">
+        <option value="basic">Basic AI</option>
+        <option value="random">Random AI</option>
+        <option value="advanced">Advanced AI</option>
+      </select>
+
+      <button id="aiBtn">Play vs AI</button>
+    </div>
+
+    <h2 id="turnText">Player 1's Turn</h2>
+
+    <div class="scoreboard">
+      <p>Player 1: <span id="p1Score">0</span></p>
+      <p>Player 2 / AI: <span id="p2Score">0</span></p>
+    </div>
+
+    <div id="boardWrapper">
+      <div id="fallingPiece"></div>
+      <div id="board"></div>
+    </div>
+
+    <p id="message"></p>
+
+    <button id="resetBtn">Reset Game</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
